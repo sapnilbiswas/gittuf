@@ -26,8 +26,8 @@ gittuf in addition to existing repository security mechanisms you may already be
 using (e.g., forge security policies). We're actively seeking feedback from
 users, please open an issue with any suggestions or bugs you encounter!
 
-gittuf also supports post-quantum cryptography, see our [PQC documentation] for
-more information!
+gittuf supports post-quantum cryptography, see our [PQC documentation] for more
+information!
 
 ## Installation, Get Started, Get Involved
 
